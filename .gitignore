@@ -1,16 +1,44 @@
-venv/
-.claude/settings.local.json
-instance/
-__pycache__/
-*.pyc
-*.pyo
-.env
-*.db
-.DS_Store
-app/static/uploads/avatars/*.jpg
-app/static/uploads/avatars/*.jpeg
-app/static/uploads/avatars/*.png
-app/static/uploads/avatars/*.gif
-app/static/uploads/avatars/*.webp
-build/
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
 dist/
+build/
+.next/
+out/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.*.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+
+# Test coverage
+coverage/
+
+# Turbo
+.turbo/
+
+# Claude Code
+.claude/settings.local.json
+
+# Uploads
+apps/api/uploads/

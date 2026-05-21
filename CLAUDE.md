@@ -1,67 +1,67 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Guidance for Claude Code when working with this repository.
 
-## Running the app
+## Stack
+
+- **Monorepo**: pnpm workspaces + Turborepo
+- **Backend** (`apps/api`): NestJS 10, TypeORM, PostgreSQL 16, JWT auth
+- **Frontend** (`apps/web`): React 18, Vite, TanStack Query v5, Tailwind CSS
+- **Shared types** (`packages/shared`): TypeScript types consumed by both apps
+- **Infrastructure**: Docker (PostgreSQL + Redis), nginx reverse proxy
+
+## Running the project
 
 ```bash
-# Activate virtualenv (Windows)
-venv\Scripts\activate
+# Start infrastructure (PostgreSQL + Redis)
+docker compose -f docker/docker-compose.yml up -d
 
-# Install dependencies
-pip install -r requirements.txt
+# Install all dependencies
+pnpm install
 
-# Run development server (port 5000)
-python run.py
+# Start both apps in dev mode
+pnpm dev
 ```
 
-The app auto-creates the SQLite database (`instance/gastos.db`) and seeds two hardcoded users (`Tiago` and `Greyce`) on first run.
+API runs on `http://localhost:4000/api/v1`  
+Web runs on `http://localhost:5173`  
+Swagger: `http://localhost:4000/api/docs`
 
 ## Environment
 
-Copy `.env` and set `SECRET_KEY` for production. In development the app uses a fallback key and SQLite. Production can override `DATABASE_URL` via environment variable (see [config.py](config.py)).
+Copy `apps/api/.env.example` to `apps/api/.env` and fill in values.  
+Root `.env` is for local overrides (not committed).
 
 ## Architecture
 
-Flask app using the application factory pattern (`create_app` in [app/__init__.py](app/__init__.py)).
+### Multi-tenancy
+Row-Level Security via PostgreSQL `SET LOCAL app.current_tenant_id`.  
+`RlsInterceptor` (`apps/api/src/common/interceptors/rls.interceptor.ts`) opens a `QueryRunner` per request, sets the config, and injects `req.queryRunner` so services operate within the tenant boundary.
 
-**Blueprints:**
+### Auth
+JWT access token (15 min, in-memory) + refresh token (30 d, httpOnly cookie).  
+Refresh endpoint rotates tokens on every call.  
+`JwtAuthGuard` is registered globally; mark public endpoints with `@Public()`.
 
-| Blueprint | Prefix | Purpose |
-|-----------|--------|---------|
-| `main_bp` | `/` | Dashboard – monthly summary per user |
-| `expenses_bp` | `/expenses` | CRUD for expenses |
-| `salaries_bp` | `/salaries` | Register/update monthly salaries |
-| `api_bp` | `/api/chart` | JSON endpoints consumed by Chart.js |
+### Modules
+| Module | Path | Purpose |
+|--------|------|---------|
+| auth | `apps/api/src/auth` | Register, login, refresh, logout |
+| tenants | `apps/api/src/tenants` | Tenant settings |
+| users | `apps/api/src/users` | Members, profile, password |
+| expenses | `apps/api/src/expenses` | CRUD + bank statement import |
+| salaries | `apps/api/src/salaries` | Monthly income |
+| investments | `apps/api/src/investments` | Portfolio entries |
+| notifications | `apps/api/src/notifications` | Telegram daily digest |
+| health | `apps/api/src/health` | `GET /health` (public) |
 
-**Models** ([app/models.py](app/models.py)):
-- `User` — hardcoded to Tiago/Greyce (seeded in `_seed_users`)
-- `Expense` — single expense or one installment of a group; stores `year`, `month`, `day` as separate integers
-- `InstallmentGroup` — parent record for parcelado (credit card installment) purchases; deleting a group cascades to all its `Expense` rows
-- `Salary` — one record per user/year/month combination (unique constraint); upserted on the manage page
-
-**Installment logic** ([app/routes/expenses.py:138](app/routes/expenses.py#L138) `_create_installments`): when payment method is "Cartão de Crédito" and type is "parcelado", a single purchase is split across N consecutive months. The last installment absorbs any rounding remainder.
-
-**Chart API** ([app/routes/api.py](app/routes/api.py)): five endpoints feed the dashboard charts. All accept `?month=&year=` query params (default: current month). The `/payment-methods` and `/monthly-vs-salary` endpoints always return the last 6 months.
-
-**Jinja2 filters** (registered in `create_app`):
-- `|brl` — formats a number as `R$ 1.234,56`
-- `|mes_nome` — converts a month integer to a 3-letter Portuguese abbreviation
-
-**Frontend**: plain Bootstrap 5 + vanilla JS. [app/static/js/expense_form.js](app/static/js/expense_form.js) controls the dynamic show/hide of bank and installment fields. [app/static/js/charts.js](app/static/js/charts.js) fetches the API endpoints and renders Chart.js charts on the dashboard.
+### Bank importers
+`apps/api/src/expenses/importers/`  
+Supported formats: Nubank CSV, OFX (SGML + XML), C6 Bank PDF.  
+Flow: multipart upload → parse → preview JSON → user confirms → save with deduplication via `external_hash` (SHA-256 of date+description+amount).
 
 ## GitHub
 
-Repositório: **https://github.com/tpaixao13/controledegastos**
+Repository: **https://github.com/tpaixao13/controledegastos**
 
-O arquivo [.claude/settings.json](.claude/settings.json) configura um hook `PostToolUse` que faz commit e push automaticamente para o GitHub sempre que Claude editar ou criar um arquivo. O commit usa a mensagem `auto(<tool>): <arquivo>`.
-
-Para o hook funcionar, o `gh` CLI deve estar autenticado:
-```bash
-"C:\Program Files\GitHub CLI\gh.exe" auth status
-```
-
-Se não estiver autenticado:
-```bash
-"C:\Program Files\GitHub CLI\gh.exe" auth login
-```
+The `.claude/settings.json` hook auto-commits and pushes to GitHub after every file edit/create.

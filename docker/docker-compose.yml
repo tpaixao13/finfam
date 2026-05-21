@@ -1,0 +1,70 @@
+name: finfam
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: finfam_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-finfam}
+      POSTGRES_USER: ${POSTGRES_USER:-finfam}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-finfam_dev}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-finfam} -d ${POSTGRES_DB:-finfam}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: finfam_redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Descomente para rodar o stack completo localmente
+  # api:
+  #   build:
+  #     context: ../apps/api
+  #     dockerfile: Dockerfile
+  #   container_name: finfam_api
+  #   restart: unless-stopped
+  #   environment:
+  #     NODE_ENV: production
+  #     POSTGRES_HOST: postgres
+  #     REDIS_HOST: redis
+  #   ports:
+  #     - "4000:4000"
+  #   depends_on:
+  #     postgres:
+  #       condition: service_healthy
+  #     redis:
+  #       condition: service_healthy
+
+  # web:
+  #   build:
+  #     context: ../apps/web
+  #     dockerfile: Dockerfile
+  #   container_name: finfam_web
+  #   restart: unless-stopped
+  #   ports:
+  #     - "3000:80"
+  #   depends_on:
+  #     - api
+
+volumes:
+  postgres_data:
+  redis_data:
