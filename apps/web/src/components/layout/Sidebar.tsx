@@ -1,18 +1,19 @@
 import { NavLink } from 'react-router-dom';
 import {
   LayoutDashboard, Receipt, Wallet, TrendingUp,
-  Settings, LogOut,
+  Settings, LogOut, CreditCard,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useAuthStore } from '@/stores/auth.store';
 import { apiPost } from '@/lib/api';
 
 const nav = [
-  { to: '/',            icon: LayoutDashboard, label: 'Dashboard' },
-  { to: '/expenses',    icon: Receipt,         label: 'Despesas' },
-  { to: '/salaries',    icon: Wallet,          label: 'Rendas' },
-  { to: '/investments', icon: TrendingUp,      label: 'Investimentos' },
-  { to: '/settings',    icon: Settings,        label: 'Configurações' },
+  { to: '/',              icon: LayoutDashboard, label: 'Dashboard' },
+  { to: '/expenses',      icon: Receipt,         label: 'Despesas' },
+  { to: '/credit-cards',  icon: CreditCard,      label: 'Cartões' },
+  { to: '/salaries',      icon: Wallet,          label: 'Rendas' },
+  { to: '/investments',   icon: TrendingUp,      label: 'Investimentos' },
+  { to: '/settings',      icon: Settings,        label: 'Configurações' },
 ];
 
 export function Sidebar() {

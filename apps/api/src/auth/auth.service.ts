@@ -64,10 +64,13 @@ export class AuthService {
   }
 
   async login(dto: LoginDto, meta?: RequestMeta) {
-    const user = await this.usersRepo.findOne({
-      where: { email: dto.email, isActive: true },
-      relations: ['tenant'],
-    });
+    const user = await this.usersRepo
+      .createQueryBuilder('u')
+      .addSelect('u.passwordHash')
+      .leftJoinAndSelect('u.tenant', 'tenant')
+      .where('u.email = :email', { email: dto.email })
+      .andWhere('u.isActive = true')
+      .getOne();
 
     if (!user || !(await bcrypt.compare(dto.password, user.passwordHash))) {
       throw new UnauthorizedException('Credenciais inválidas');

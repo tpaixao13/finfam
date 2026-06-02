@@ -2,19 +2,9 @@ import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository, QueryRunner } from 'typeorm';
 import { Salary } from './entities/salary.entity';
+import { CreateSalaryDto } from './dto/create-salary.dto';
 
-export interface CreateSalaryDto {
-  userId?: string;
-  year: number;
-  month: number;
-  amount: number;
-  company?: string;
-  incomeType?: 'fixed' | 'variable';
-  paymentDay?: number;
-  paymentDayType?: 'fixed' | 'business_day';
-  received?: boolean;
-  months?: number; // criar N meses consecutivos
-}
+export { CreateSalaryDto };
 
 @Injectable()
 export class SalariesService {

@@ -22,10 +22,6 @@
     "docker:logs": "docker compose -f docker/docker-compose.yml logs -f",
     "format": "prettier --write \"**/*.{ts,tsx,json,md}\""
   },
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ],
   "devDependencies": {
     "prettier": "^3.3.3",
     "turbo": "^2.3.3",

@@ -28,10 +28,10 @@ export class Expense {
   @Column({ name: 'user_id' })
   userId: string;
 
-  @Column({ name: 'installment_group_id', nullable: true })
+  @Column({ name: 'installment_group_id', type: 'uuid', nullable: true })
   installmentGroupId: string | null;
 
-  @Column({ name: 'recurring_group_id', nullable: true })
+  @Column({ name: 'recurring_group_id', type: 'uuid', nullable: true })
   recurringGroupId: string | null;
 
   @Column({ name: 'installment_number', type: 'smallint', nullable: true })
@@ -82,8 +82,19 @@ export class Expense {
   @Column({ type: 'text', nullable: true })
   notes: string | null;
 
-  @Column({ name: 'external_hash', length: 64, nullable: true, unique: false })
+  @Column({ name: 'external_hash', type: 'varchar', length: 64, nullable: true })
   externalHash: string | null;
+
+  /** FK para o cartão de crédito (opcional) */
+  @Column({ name: 'credit_card_id', type: 'uuid', nullable: true })
+  creditCardId: string | null;
+
+  /** Mês de fatura calculado pelo closing_day do cartão (null = sem cartão) */
+  @Column({ name: 'billing_year', type: 'smallint', nullable: true })
+  billingYear: number | null;
+
+  @Column({ name: 'billing_month', type: 'smallint', nullable: true })
+  billingMonth: number | null;
 
   @CreateDateColumn({ name: 'created_at', type: 'timestamptz' })
   createdAt: Date;

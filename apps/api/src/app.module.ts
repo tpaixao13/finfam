@@ -9,6 +9,10 @@ import { ExpensesModule } from './expenses/expenses.module';
 import { SalariesModule } from './salaries/salaries.module';
 import { InvestmentsModule } from './investments/investments.module';
 import { HealthModule } from './health/health.module';
+import { NotificationsModule } from './notifications/notifications.module';
+import { QueueModule } from './queue/queue.module';
+import { AdminModule } from './admin/admin.module';
+import { CreditCardsModule } from './credit-cards/credit-cards.module';
 import { pinoLoggerModule } from './logger';
 
 @Module({
@@ -28,6 +32,7 @@ import { pinoLoggerModule } from './logger';
     ]),
 
     pinoLoggerModule,
+    QueueModule,
     DatabaseModule,
     AuthModule,
     TenantsModule,
@@ -35,7 +40,10 @@ import { pinoLoggerModule } from './logger';
     ExpensesModule,
     SalariesModule,
     InvestmentsModule,
+    NotificationsModule,
     HealthModule,
+    AdminModule,
+    CreditCardsModule,
   ],
 })
 export class AppModule {}

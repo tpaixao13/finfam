@@ -5,7 +5,8 @@ import {
 import { ApiTags, ApiBearerAuth } from '@nestjs/swagger';
 import { Request } from 'express';
 import { QueryRunner } from 'typeorm';
-import { InvestmentsService, CreateInvestmentDto } from './investments.service';
+import { InvestmentsService } from './investments.service';
+import { CreateInvestmentDto } from './dto/create-investment.dto';
 import { RlsInterceptor } from '../common/interceptors/rls.interceptor';
 import { CurrentUser } from '../common/decorators/user.decorator';
 

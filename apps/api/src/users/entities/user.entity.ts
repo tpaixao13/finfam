@@ -21,7 +21,7 @@ export class User {
   @Column({ name: 'password_hash', length: 255, select: false })
   passwordHash: string;
 
-  @Column({ name: 'avatar_url', nullable: true, length: 500 })
+  @Column({ name: 'avatar_url', type: 'varchar', nullable: true, length: 500 })
   avatarUrl: string | null;
 
   @Column({ name: 'is_owner', default: false })

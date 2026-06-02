@@ -15,7 +15,7 @@ export class Salary {
   @Column({ name: 'user_id' })
   userId: string;
 
-  @Column({ name: 'salary_group_id', nullable: true })
+  @Column({ name: 'salary_group_id', type: 'uuid', nullable: true })
   salaryGroupId: string | null;
 
   @Column({ type: 'smallint' })
@@ -27,7 +27,7 @@ export class Salary {
   @Column({ type: 'numeric', precision: 12, scale: 2 })
   amount: number;
 
-  @Column({ nullable: true, length: 200 })
+  @Column({ type: 'varchar', nullable: true, length: 200 })
   company: string | null;
 
   @Column({

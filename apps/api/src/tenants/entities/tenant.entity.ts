@@ -32,7 +32,7 @@ export class Tenant {
   @Column({ name: 'plan_expires_at', type: 'timestamptz', nullable: true })
   planExpiresAt: Date | null;
 
-  @Column({ name: 'stripe_customer_id', nullable: true, length: 100 })
+  @Column({ name: 'stripe_customer_id', type: 'varchar', nullable: true, length: 100 })
   stripeCustomerId: string | null;
 
   @CreateDateColumn({ name: 'created_at', type: 'timestamptz' })

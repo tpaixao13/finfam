@@ -31,8 +31,12 @@ export function LoginPage() {
 
       setAuth(res.accessToken, res.user, res.tenant);
       navigate('/');
-    } catch {
-      setError('root', { message: 'Email ou senha incorretos' });
+    } catch (err: unknown) {
+      const status = (err as { response?: { status?: number } })?.response?.status;
+      const msg = status === 401
+        ? 'Email ou senha incorretos'
+        : 'Erro ao entrar. Tente novamente.';
+      setError('root', { message: msg });
     }
   }
 

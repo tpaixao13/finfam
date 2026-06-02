@@ -5,7 +5,8 @@ import {
 import { ApiTags, ApiBearerAuth } from '@nestjs/swagger';
 import { Request } from 'express';
 import { QueryRunner } from 'typeorm';
-import { SalariesService, CreateSalaryDto } from './salaries.service';
+import { SalariesService } from './salaries.service';
+import { CreateSalaryDto } from './dto/create-salary.dto';
 import { RlsInterceptor } from '../common/interceptors/rls.interceptor';
 import { CurrentUser } from '../common/decorators/user.decorator';
 

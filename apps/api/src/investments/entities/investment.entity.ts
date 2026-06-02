@@ -31,7 +31,7 @@ export class Investment {
   @Column({ name: 'annual_rate', type: 'numeric', precision: 6, scale: 4, nullable: true })
   annualRate: number | null;
 
-  @Column({ name: 'crypto_coin', nullable: true, length: 50 })
+  @Column({ name: 'crypto_coin', type: 'varchar', nullable: true, length: 50 })
   cryptoCoin: string | null;
 
   @Column({ name: 'crypto_buy_price', type: 'numeric', precision: 18, scale: 8, nullable: true })

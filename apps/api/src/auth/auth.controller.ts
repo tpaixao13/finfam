@@ -85,7 +85,7 @@ export class AuthController {
     if (req.user?.tokenId) {
       await this.authService.logout(req.user.tokenId);
     }
-    res.clearCookie('refresh_token', { path: '/api/auth' });
+    res.clearCookie('refresh_token', { path: '/api/v1/auth' });
   }
 
   @Post('logout-all')
@@ -97,7 +97,7 @@ export class AuthController {
     @Res({ passthrough: true }) res: Response,
   ) {
     await this.authService.logoutAll(userId);
-    res.clearCookie('refresh_token', { path: '/api/auth' });
+    res.clearCookie('refresh_token', { path: '/api/v1/auth' });
   }
 
   private setRefreshCookie(res: Response, token: string) {
@@ -106,7 +106,7 @@ export class AuthController {
       secure: process.env.NODE_ENV === 'production',
       sameSite: 'lax',
       maxAge: THIRTY_DAYS_MS,
-      path: '/api/auth',
+      path: '/api/v1/auth',
     });
   }
 }

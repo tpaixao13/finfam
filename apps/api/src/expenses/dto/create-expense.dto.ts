@@ -1,6 +1,6 @@
 import {
   IsString, IsNumber, IsEnum, IsBoolean, IsOptional,
-  IsInt, Min, Max, MinLength, MaxLength,
+  IsInt, IsUUID, Min, Max, MinLength, MaxLength,
 } from 'class-validator';
 import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
 import { ExpenseCategory, PaymentMethod, BankName } from '../entities/expense.entity';
@@ -54,4 +54,9 @@ export class CreateExpenseDto {
   @IsOptional()
   @IsString()
   userId?: string;
+
+  @ApiPropertyOptional({ description: 'ID do cartão de crédito. Ativa o cálculo automático de fatura.' })
+  @IsOptional()
+  @IsUUID()
+  creditCardId?: string;
 }

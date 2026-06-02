@@ -2,20 +2,9 @@ import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository, QueryRunner } from 'typeorm';
 import { Investment } from './entities/investment.entity';
+import { CreateInvestmentDto } from './dto/create-investment.dto';
 
-export interface CreateInvestmentDto {
-  userId?: string;
-  description: string;
-  amount: number;
-  investmentType: 'fixed_income' | 'crypto' | 'stocks' | 'real_estate';
-  annualRate?: number;
-  cryptoCoin?: string;
-  cryptoBuyPrice?: number;
-  cryptoQuantity?: number;
-  year: number;
-  month: number;
-  notes?: string;
-}
+export { CreateInvestmentDto };
 
 @Injectable()
 export class InvestmentsService {

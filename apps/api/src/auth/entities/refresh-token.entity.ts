@@ -24,10 +24,10 @@ export class RefreshToken {
   @Column({ default: false })
   revoked: boolean;
 
-  @Column({ name: 'user_agent', nullable: true, length: 500 })
+  @Column({ name: 'user_agent', type: 'varchar', nullable: true, length: 500 })
   userAgent: string | null;
 
-  @Column({ name: 'ip_address', nullable: true })
+  @Column({ name: 'ip_address', type: 'varchar', nullable: true, length: 45 })
   ipAddress: string | null;
 
   @CreateDateColumn({ name: 'created_at', type: 'timestamptz' })

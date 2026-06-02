@@ -9,6 +9,8 @@ import { SalariesPage } from '@/pages/salaries/Salaries';
 import { InvestmentsPage } from '@/pages/investments/Investments';
 import { SettingsPage } from '@/pages/settings/Settings';
 import { TrialExpiredPage } from '@/pages/auth/TrialExpired';
+import { AdminPage } from '@/pages/admin/AdminPage';
+import { CreditCardsPage } from '@/pages/credit-cards/CreditCards';
 
 function ProtectedRoute() {
   const { isAuthenticated, isTrialExpired } = useAuthStore();
@@ -38,13 +40,18 @@ export const router = createBrowserRouter([
     element: <TrialExpiredPage />,
   },
   {
+    path: '/admin',
+    element: <AdminPage />,
+  },
+  {
     element: <ProtectedRoute />,
     children: [
       {
         element: <Layout />,
         children: [
           { path: '/',             element: <DashboardPage /> },
-          { path: '/expenses',     element: <ExpensesPage /> },
+          { path: '/expenses',      element: <ExpensesPage /> },
+          { path: '/credit-cards', element: <CreditCardsPage /> },
           { path: '/salaries',     element: <SalariesPage /> },
           { path: '/investments',  element: <InvestmentsPage /> },
           { path: '/settings',     element: <SettingsPage /> },

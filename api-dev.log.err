@@ -1,0 +1,348 @@
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:243
+        if (this.isReleased) throw new QueryRunnerAlreadyReleasedError()
+                                   ^
+
+
+QueryRunnerAlreadyReleasedError: Query runner already released. Cannot run queries anymore.
+    at PostgresQueryRunner.query (C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:243:36)
+    at PostgresQueryRunner.commitTransaction (C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:205:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Object.next (C:\Users\tiago.paixao\Documents\Python\finfam\apps\api\src\common\interceptors\rls.interceptor.ts:43:11)
+
+Node.js v20.20.2
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:243
+        if (this.isReleased) throw new QueryRunnerAlreadyReleasedError()
+                                   ^
+
+
+QueryRunnerAlreadyReleasedError: Query runner already released. Cannot run queries anymore.
+    at PostgresQueryRunner.query (C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:243:36)
+    at PostgresQueryRunner.commitTransaction (C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:205:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Object.next (C:\Users\tiago.paixao\Documents\Python\finfam\apps\api\src\common\interceptors\rls.interceptor.ts:43:11)
+
+Node.js v20.20.2
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:243
+        if (this.isReleased) throw new QueryRunnerAlreadyReleasedError()
+                                   ^
+
+
+QueryRunnerAlreadyReleasedError: Query runner already released. Cannot run queries anymore.
+    at PostgresQueryRunner.query (C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:243:36)
+    at PostgresQueryRunner.commitTransaction (C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:205:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Object.next (C:\Users\tiago.paixao\Documents\Python\finfam\apps\api\src\common\interceptors\rls.interceptor.ts:43:11)
+
+Node.js v20.20.2
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:243
+        if (this.isReleased) throw new QueryRunnerAlreadyReleasedError()
+                                   ^
+
+
+QueryRunnerAlreadyReleasedError: Query runner already released. Cannot run queries anymore.
+    at PostgresQueryRunner.query (C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:243:36)
+    at PostgresQueryRunner.commitTransaction (C:\Users\tiago.paixao\Documents\Python\finfam\node_modules\.pnpm\typeorm@0.3.30_ioredis@5.10.1_pg@8.21.0_ts-node@10.9.2_@types+node@22.19.19_typescript@5.9.3_\node_modules\typeorm\driver\src\driver\postgres\PostgresQueryRunner.ts:205:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Object.next (C:\Users\tiago.paixao\Documents\Python\finfam\apps\api\src\common\interceptors\rls.interceptor.ts:43:11)
+
+Node.js v20.20.2
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1
+It is highly recommended to use a minimum Redis version of 6.2.0
+             Current: 5.0.14.1

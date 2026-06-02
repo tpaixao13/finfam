@@ -62,6 +62,6 @@ Flow: multipart upload → parse → preview JSON → user confirms → save wit
 
 ## GitHub
 
-Repository: **https://github.com/tpaixao13/controledegastos**
+Repository: **https://github.com/tpaixao13/finfam**
 
 The `.claude/settings.json` hook auto-commits and pushes to GitHub after every file edit/create.
